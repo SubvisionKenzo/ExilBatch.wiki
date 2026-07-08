@@ -15,7 +15,7 @@
 
             Il permet d’exécuter vos projets dans un format unique appelé ECB.
 
-<img width="896" height="550" alt="Capture d’écran 2026-07-08 162832" src="https://github.com/user-attachments/assets/68aaaed0-cfb4-45fd-babc-242c4f265ba0" />
+<img width="1187" height="795" alt="Capture d’écran 2026-07-08 162927" src="https://github.com/user-attachments/assets/46f31461-dd3c-4b23-8ffb-eb1592133c3a" />
 
 2. **– Comment fonctionne ExilBatch ?**
 
